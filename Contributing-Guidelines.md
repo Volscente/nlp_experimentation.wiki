@@ -4,7 +4,7 @@ Please follow the steps listed below.
 
 # 1. Create Issue & Branch
 * From the GitHub repository page, go to the `Projects` tab
-* Select the GitHub Project `NLP Experimentation Project` (or go directly to [NLP Experimentation Project](https://github.com/users/Volscente/projects/5/views/1))
+* Select the GitHub Project `NLP Experimentation Project` (or go directly to [NLP Experimentation Project](https://github.com/users/Volscente/projects/9))
 * Under the `In Progress` column, select `Add Item`
 * Give the issue a proper name following the convention `<Feature Name>` (e.g., Develop Linear Regression Model)
 * Click on the new created issue
